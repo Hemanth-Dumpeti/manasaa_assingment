@@ -114,7 +114,8 @@ total_class_marks = 0
 highest_student = None
 for student in students:
     total = sum(student["marks"].values())
-    average = total / 5
+    average = total / len(student["marks"])
+    print(average)
     student["total"] = total
     student["average"] = average
     if min(student["marks"].values()) < 40:
