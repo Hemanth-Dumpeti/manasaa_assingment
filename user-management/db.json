@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 3,
+      "name": "Rohan Mehta",
+      "email": "rohan@example.com",
+      "role": "Viewer"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Iyer",
+      "email": "sneha@example.com",
+      "role": "Editor"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Rao",
+      "email": "vikram@example.com",
+      "role": "Viewer"
+    },
+    {
+      "id": 6,
+      "name": "Ananya Das",
+      "email": "ananya@example.com",
+      "role": "Admin"
+    },
+    {
+      "id": 7,
+      "name": "Karthik N",
+      "email": "karthik@example.com",
+      "role": "Viewer"
+    },
+    {
+      "id": 8,
+      "name": "Meera Nair",
+      "email": "meera@example.com",
+      "role": "Editor"
+    },
+    {
+      "name": "sun Reddy",
+      "email": "SunRedddy@gmail.com",
+      "role": "Admin",
+      "id": 9
+    },
+    {
+      "name": "nrrro",
+      "email": "dqiidn@gmail.com",
+      "role": "Admin",
+      "id": 10
+    }
+  ]
+}
